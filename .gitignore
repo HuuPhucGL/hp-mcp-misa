@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+# du lieu ke toan, sao luu, file Excel ket qua - KHONG dua len GitHub
+*.bak
+*.mdf
+*.ldf
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.json
+*.dll
+*.exe
